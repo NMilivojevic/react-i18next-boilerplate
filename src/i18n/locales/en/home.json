@@ -1,0 +1,24 @@
+{
+  "title": "react-i18next boilerplate",
+  "greeting": "Hello, <strong>{{name}}</strong>!",
+  "description": "A minimal React + TypeScript setup demonstrating the core i18next features: namespaces, interpolation, pluralization, and language detection with localStorage persistence.",
+  "features": {
+    "heading": "What's included",
+    "namespaces": "Multiple namespaces (common, home)",
+    "interpolation": "Interpolation",
+    "pluralization": "Pluralization",
+    "detection": "Language detection + localStorage persistence",
+    "typescript": "TypeScript key typing via i18next.d.ts"
+  },
+  "counter": {
+    "heading": "Pluralization",
+    "label_one": "{{count}} unread message",
+    "label_other": "{{count}} unread messages",
+    "add": "+",
+    "remove": "−"
+  },
+  "namespaces": {
+    "heading": "Namespaces",
+    "description": "The nav links below come from the <code>common</code> namespace, while this content uses the <code>home</code> namespace."
+  }
+}
